@@ -47,17 +47,15 @@ Frontend runs at: http://localhost:3000
 
 ## Environment Files
 
-### backend/.env
+Create a `.env` file inside the `backend` folder (this file is in `.gitignore` and will never be pushed to GitHub):
+
 ```
 PORT=5000
-MONGO_URI=mongodb://localhost:27017/ecommerce
-JWT_SECRET=ecommerce_super_secret_key_2024
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key_here
 ```
 
-### frontend/.env
-```
-REACT_APP_API_URL=http://localhost:5000/api
-```
+A sample template is available at `backend/.env.example`.
 
 ---
 
